@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 30px;
+        }
+
+        #container {
+            display: grid;
+            grid-template-areas:
+                "uno dos dos tres"
+                "uno cinco siete cuatro"
+                "uno ocho seis cuatro";
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: 150px 130px 130px;
+            gap: 10px;
+            max-width: 1200px;
+            margin: 0 auto;
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        .caja {
+            border: 1px solid black;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5em;
+            font-weight: bold;
+        }
+
+        .uno {
+            background-color: green;
+            grid-area: uno;
+        }
+
+        .dos {
+            background-color: green;
+            grid-area: dos;
+        }
+
+        .tres {
+            background-color: red;
+            grid-area: tres;
+        }
+
+        .cuatro {
+            background-color: green;
+            grid-area: cuatro;
+        }
+
+        .cinco {
+            background-color: orange;
+            grid-area: cinco;
+        }
+
+        .seis {
+            background-color: orange;
+            grid-area: seis;
+        }
+
+        .siete {
+            background-color: red;
+            grid-area: siete;
+        }
+
+        .ocho {
+            background-color: red;
+            grid-area: ocho;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Grid 1</h1>
+    <div id="container">
+        <div class="caja uno">UNO</div>
+        <div class="caja dos">DOS</div>
+        <div class="caja tres">TRES</div>
+        <div class="caja cuatro">CUATRO</div>
+        <div class="caja cinco">CINCO</div>
+        <div class="caja seis">SEIS</div>
+        <div class="caja siete">SIETE</div>
+        <div class="caja ocho">OCHO</div>
+    </div>
+</body>
+
+</html>
